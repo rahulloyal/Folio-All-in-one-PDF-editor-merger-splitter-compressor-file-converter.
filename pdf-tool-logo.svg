@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="180" y1="120" x2="850" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#292929"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="340" y1="245" x2="690" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F4F5F8"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="512" y1="425" x2="512" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#37D7F5" stop-opacity=".76"/>
+      <stop offset=".45" stop-color="#168EFF" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#168EFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="340" y1="432" x2="684" y2="432" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63E7FF"/>
+      <stop offset=".5" stop-color="#27C8F5"/>
+      <stop offset="1" stop-color="#65E9FF"/>
+    </linearGradient>
+    <filter id="shadow" x="270" y="170" width="510" height="700" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="soft" x="300" y="390" width="430" height="250" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <!-- Rounded app tile -->
+  <rect x="90" y="90" width="844" height="844" rx="190" fill="url(#bg)"/>
+  <rect x="91.5" y="91.5" width="841" height="841" rx="188.5" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="3"/>
+  <!-- Subtle paper shadow and rear sheet -->
+  <rect x="328" y="222" width="386" height="570" rx="48" transform="rotate(5 328 222)" fill="#777B83" opacity=".28"/>
+  <rect x="326" y="222" width="386" height="570" rx="48" fill="#000000" opacity=".32" filter="url(#shadow)"/>
+  <!-- Main PDF page -->
+  <rect x="300" y="218" width="424" height="588" rx="48" fill="url(#paper)"/>
+  <!-- Document thumbnail -->
+  <rect x="344" y="264" width="92" height="112" rx="16" fill="#D9DCE5"/>
+  <rect x="466" y="264" width="158" height="13" rx="6.5" fill="#D4D5DA"/>
+  <rect x="466" y="306" width="204" height="13" rx="6.5" fill="#D4D5DA"/>
+  <rect x="466" y="348" width="158" height="13" rx="6.5" fill="#D4D5DA"/>
+  <rect x="344" y="405" width="328" height="13" rx="6.5" fill="#D4D5DA"/>
+  <rect x="344" y="451" width="278" height="13" rx="6.5" fill="#D4D5DA"/>
+  <!-- Scan illumination -->
+  <rect x="318" y="430" width="388" height="190" fill="url(#scan)" filter="url(#soft)"/>
+  <rect x="318" y="430" width="388" height="190" fill="url(#scan)"/>
+  <rect x="344" y="486" width="328" height="13" rx="6.5" fill="#7F9CC5" opacity=".23"/>
+  <rect x="344" y="535" width="280" height="13" rx="6.5" fill="#7F9CC5" opacity=".16"/>
+  <rect x="344" y="620" width="260" height="13" rx="6.5" fill="#D4D5DA" opacity=".7"/>
+  <rect x="344" y="666" width="220" height="13" rx="6.5" fill="#D4D5DA" opacity=".7"/>
+  <!-- Scan beam -->
+  <rect x="240" y="418" width="544" height="29" rx="14.5" fill="#20BFEF" opacity=".2" filter="url(#soft)"/>
+  <rect x="236" y="411" width="552" height="31" rx="15.5" fill="url(#bar)"/>
+  <rect x="250" y="414" width="524" height="5" rx="2.5" fill="#D8FAFF" opacity=".5"/>
+  <!-- Minimal signature-like finishing mark -->
+  <path d="M628 704C642 687 646 668 648 646C650 626 654 612 660 601C664 594 666 608 662 624C658 640 650 656 645 670C641 682 644 691 653 686C661 682 667 667 672 659C677 650 680 661 684 670C688 678 696 674 704 666" stroke="#17191D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
