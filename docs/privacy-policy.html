@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Folio Offline PDF Workbench</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">Folio</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a class="active" href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 5, 2026 &middot; App: Folio — Offline PDF Workbench (com.foliopdf.app.folio_pdf)</p>
+
+    <div class="card">
+      <h2>1. Overview &amp; Data Controller</h2>
+      <p>Folio — Offline PDF Workbench (&ldquo;Folio&rdquo;, &ldquo;the App&rdquo;) is developed and published by <strong>Rahul Loyal Dalmas</strong> in association with <strong>Shruhh Inc</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), based in India.</p>
+      <p>Folio is engineered as a 100% offline, on-device PDF utility. All document summarization, question answering, merging, splitting, conversion, scanning enhancement, watermarking, watermark analysis and removal, signing, redaction, form editing, comparison, and encryption/decryption run locally on your device. We do not operate cloud processing servers, and your documents never leave your device through Folio.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Information We Do Not Collect</h2>
+      <p>We do <strong>NOT</strong> collect, transmit, sell, rent, or share any personal or sensitive user data. Specifically, Folio does not collect:</p>
+      <ul>
+        <li>Personal identifiers (name, email address, phone number, or physical address)</li>
+        <li>Account credentials (the App has no login or user accounts)</li>
+        <li>PDF contents, extracted text, images, signatures, passwords, or metadata</li>
+        <li>Device identifiers, Android Advertising ID (AAID), IP addresses, or location data</li>
+        <li>Usage analytics, behavioral telemetry, or automated crash logs</li>
+        <li>Financial or payment information</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. Offline Processing &amp; Local Storage</h2>
+      <p>Folio stores limited operational state strictly on your device:</p>
+      <ul>
+        <li><strong>App Preferences &amp; History:</strong> Onboarding completion status and your recent summary/tool history (document title, tool name, page count, file size, timestamp, and summary text) are saved locally using Android SharedPreferences. You can delete individual items or clear all history at any time inside Library or Settings.</li>
+        <li><strong>In-Memory Session Cache:</strong> Active file bytes are held temporarily in memory during your session and discarded when you close the App.</li>
+        <li><strong>Temporary Export Cache:</strong> When saving to Downloads or opening the system Share sheet, Folio writes a temporary file to the App cache directory and removes temporary download staging files immediately after completion.</li>
+        <li><strong>System Backups Disabled:</strong> Folio disables Android cloud Auto Backup (<code>allowBackup=false</code>) so local App history is not automatically synced to cloud backup storage.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Device Permissions &amp; System Access</h2>
+      <p>Folio requests only the minimum system access required for core PDF functionality and does not request the Android <code>INTERNET</code> permission:</p>
+      <ul>
+        <li><strong>Document &amp; Image Picker (Storage Access Framework):</strong> Used solely when you tap to select PDF, Office, HTML, or image files. Folio accesses only the specific files you explicitly choose.</li>
+        <li><strong>Legacy Storage Permission (Android 9 / API 28 and below only):</strong> <code>WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion=28</code>) is requested only when saving exported files to your Downloads folder on older Android versions. On Android 10 (API 29) and newer, files are saved via Android <code>MediaStore.Downloads</code> without broad storage permissions.</li>
+        <li><strong>System Share &amp; Print Intents:</strong> If you tap Share or Print, Android hands the selected output file to the external app or printer service you choose. Once handed off, that third-party app is governed by its own privacy policy.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>5. Cookies, Ads &amp; Third-Party SDKs</h2>
+      <ul>
+        <li><strong>No Cookies or Tracking:</strong> Folio does not use HTTP cookies, web beacons, pixels, advertising identifiers, or cross-app tracking.</li>
+        <li><strong>No Advertisements:</strong> The App contains zero ad networks.</li>
+        <li><strong>No External AI APIs:</strong> Summarization uses deterministic local extractive algorithms (TextRank, TF-IDF, and MMR), and Ask in PDF uses local BM25 ranking. No text is sent to third-party AI providers.</li>
+        <li><strong>Bundled Open-Source &amp; PDF Libraries:</strong> All fonts and libraries are packaged inside the App and operate offline without transmitting data.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>Folio is a general-purpose productivity utility and is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). Because we do not collect any personal data from any user, we do not knowingly collect personal information from children.</p>
+    </div>
+
+    <div class="card">
+      <h2>7. Data Security &amp; User Responsibility</h2>
+      <p>Because all files remain on your device, document security depends on your device&rsquo;s operating system security (screen lock, device encryption, and file permissions). When you use Protect PDF to encrypt a file, remember your password carefully&mdash;we cannot access or recover lost passwords.</p>
+    </div>
+
+    <div class="card">
+      <h2>8. Your Rights &amp; Data Deletion</h2>
+      <p>Because Folio stores no data on external servers, you maintain full control on-device:</p>
+      <ul>
+        <li>Delete saved history items or clear all history from the Library or Settings screen.</li>
+        <li>Uninstall Folio at any time to permanently erase all local app preferences and cache.</li>
+        <li>Depending on your region (including India&rsquo;s Digital Personal Data Protection Act, EU/UK GDPR, and US state privacy laws), you may contact us with any privacy questions.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>9. Changes to This Policy &amp; Contact</h2>
+      <p>We may update this Privacy Policy as Folio evolves. Any updates will be reflected by a revised Effective Date inside the App and on this page.</p>
+      <p>
+        <strong>Developer:</strong> Rahul Loyal Dalmas<br />
+        <strong>Organization:</strong> Shruhh Inc<br />
+        <strong>Country:</strong> India<br />
+        <strong>Support Email:</strong> <a href="mailto:itsrahulloyaldalmas@gmail.com">itsrahulloyaldalmas@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      <a href="terms.html">Terms &amp; Conditions</a> &middot; <a href="support.html">Support</a> &middot; &copy; 2026 Rahul Loyal Dalmas / Shruhh Inc
+    </footer>
+  </div>
+</body>
+</html>
